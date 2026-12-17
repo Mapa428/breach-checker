@@ -1,5 +1,8 @@
+# Weryfikacja w CI: obrazy pobrane z rejestru zamiast budowania z kodu
 services:
   backend:
     image: ${BACKEND_IMAGE}
   frontend:
     image: ${FRONTEND_IMAGE}
+  log:
+    image: ${LOG_IMAGE}
